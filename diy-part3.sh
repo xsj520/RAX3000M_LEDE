@@ -43,7 +43,7 @@ sed -i 's/"Watchcat"/"断网重启"/g' `grep "Watchcat" -rl ./`
 sed -i 's/"Dockerman JS"/"DOCKER"/g' `grep "Dockerman JS" -rl ./`
 sed -i 's/"SQM 队列管理"/"网速限速"/g' `grep "SQM 队列管理" -rl ./`
 sed -i 's/"交换机"/"端口设置"/g' `grep "交换机" -rl ./`
-
+sed -i 's/"CPU 性能优化调节"/"性能调节"/g' `grep "CPU 性能优化调节" -rl ./`
 sed -i 's/"FileBrowser"/"文件管理"/g' `grep "FileBrowser" -rl ./`
 sed -i 's/"Docker Manager"/"DOCKER"/g' `grep "Docker Manager" -rl ./`
 sed -i 's/"DHCP"/"地址分配"/g' `grep "DHCP" -rl ./`
