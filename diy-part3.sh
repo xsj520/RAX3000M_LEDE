@@ -8,7 +8,7 @@
 # https://github.com/P3TERX/Actions-OpenWrt
 
 # Modify default IP
-sed -i 's/192.168.1.1/192.168.1.2/g' package/base-files/files/bin/config_generate
+sed -i 's/192.168.1.1/192.168.3.3/g' package/base-files/files/bin/config_generate
 
 git clone --depth=1 https://github.com/xsj520/luci-theme-aurora feeds/luci/themes/luci-theme-aurora
 
